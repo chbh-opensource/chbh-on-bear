@@ -136,7 +136,7 @@ Guides and documentation for MEG analysis and data collection at the CHBH
 	- **Electrical Stimulation** - [DS7A Constant Current Stimulator](https://www.digitimer.com/product/human-neurophysiology/peripheral-stimulators/ds7a-ds7ah-hv-current-stimulator/)
 
 
--   **Analysis/Quality Control**
+-   **Analysis/Quality Control/Education**
 
     ---
 
@@ -154,6 +154,12 @@ Guides and documentation for MEG analysis and data collection at the CHBH
 	- [InHouse Measurement](analysis/inhouse_measurement.md)
 	
 	- [Prepare Headmodel](analysis/prepare_headmodel.md)
+
+    ---
+
+    Education
+	
+	- [MSc Research Practical](analysis/msc_prac.md)
 
 
 -   **Troubleshooting/FAQ**
