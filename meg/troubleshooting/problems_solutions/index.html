@@ -4431,6 +4431,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#any-other-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Any other issues
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -6384,6 +6395,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#any-other-issues" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Any other issues
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -6415,15 +6437,34 @@
 <p class="admonition-title">MEGIN may have already contaced HC personnel about the error, and already started a Measurement Window.<br />If not, then ...</p>
 </div>
 <ul>
-<li>
-<p><strong>Immediately start a Measurement Window</strong> <strong>[Off_Site_Procedure]</strong> to put the <strong>system into collection mode/helium boiling off into tanks</strong>. 
+<li><strong>Immediately start a Measurement Window</strong> <strong>[Off_Site_Procedure]</strong> to put the <strong>system into collection mode/helium boiling off into tanks</strong>. 
 This may remove/stop the receiving of the “<strong>Error in cryocooler! ...</strong>” error message, but it <strong>won’t stop helium loss</strong>. 
-<strong>Helium is still evacuating</strong> (<em>horizontal line seen in IHR Tank pressure plot</em>) but it will <strong>start helium collection into the tanks to reduce loss</strong>. </p>
+<strong>Helium is still evacuating</strong> (<em>horizontal line seen in IHR Tank pressure plot</em>) but it will <strong>start helium collection into the tanks to reduce loss</strong>. </li>
+<li><strong>View the Status Codes</strong> (<strong>[Off_Site_Procedure]</strong>, or <strong><a href="../ihr_status_codes/">IHR Status Codes</a></strong>) to <strong>try and diagnose the error code generated</strong>. </li>
+</ul>
+<p><strong><span style="color:blue">Now try to diagnose the cryocooler error.</span></strong></p>
+<ul>
+<li><strong>Ring Security</strong> (ext. <strong>0121 414 4444</strong>) to <strong>check if a Fire Alarm has shut down the building plant machinery/Chillers, so cooling water is not available</strong>.</li>
+<li><strong><span style="color:blue">If it has</span></strong>, ask <strong>Security to call back</strong> once the Alarm is deactivated, hopefully to inform that the plant machinery/Chillers is/are back online, or will be soon.<ul>
+<li>Keep an eye on the data log, <strong>[Off_Site_Procedure]</strong>, waiting to see the code "0x800" signfying normal, idle status.</li>
+<li>Put the IHR back into Normal mode to start liquefaction, <strong>[Off_Site_Procedure]</strong>. Check the data log again to make sure Status Code "0x400" is showing.</li>
+</ul>
 </li>
-<li>
-<p>Now try to diagnose the error. Ring Security (ext. 0121 414 4444) to check if a Fire Alarm has shut down the building plant machinery/Chillers, so cooling water is not available.
-If no Fire Alarm, report the loss of cooling water to Security requesting that Estates be informed.</p>
+<li>If a <strong><span style="color:blue">Fire Alarm hasn't been reported</span></strong> from any building (CHBH, 52PR, GK), then <strong>log a job with Security</strong> that <strong>CHBH cooling water has been lost</strong>, and that the <strong>on-call Maintenance engineers need to be contacted</strong>.<ul>
+<li><strong>Provide a contact number to Security</strong>, asking for them, or the relevant Maintenance personnel, to <strong>call back</strong> once the cooling water has been restored.</li>
+<li>Keep an eye on the data log, <strong>[Off_Site_Procedure]</strong>, waiting to see the code "0x800" signfying normal, idle status.</li>
+<li><strong>Phone Security back again to check</strong>, if not had a call back from them, or any relevant engineer, within any allotted time frame agreed for any possible repair.</li>
+<li><strong>On-site CHBH attendence may be required</strong>, to help Maintenance personnel if they need access, or any questions/queries they may have can't be answered over the ’phone. Physical presence is required to show/help them.</li>
+</ul>
 </li>
+</ul>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p><span style="font-size:medium"><strong>Estates usually advise it may take a while for the Chillers to reboot/restart</strong>.<br />
+Keep an eye on the "<em>Follow data log</em>", looking for "<strong>0x800</strong>" (<em>normal idle status</em>), indicating "<strong>SUMITOMO_DIAG_SOLENOID_OPEN</strong>", indicating "<strong>cooling water back</strong>", indicating <strong>"Normal Mode" can be resumed</strong>, <strong>[Off_Site_Procedure]</strong>.</span></p>
+</div>
+<ul>
+<li><strong><span style="color:maroon">Cryocooler is online again</span></strong>, <em>might</em> be reported by the IHR, once liquefaction is confirmed/crycooler is running.</li>
 </ul>
 <h3 id="abnormal-liquefaction-rate"><strong><span style="color:red">Abnormal liquefaction rate</span></strong></h3>
 <ul>
@@ -6453,7 +6494,7 @@ If no Fire Alarm, report the loss of cooling water to Security requesting that E
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p><span style="font-size:medium"><strong><span style="color:red">This check can only be performed locally, at the IHR PC in the Tank Room (G24), so an on-site visit will be required.</span><br /></strong> <strong>Occasionally, if the gantry hasn't been properly/securely moved to 25</strong>, after a short while the <strong>traffic light LED could change to <span style="color:Green">solid green</span></strong>. <br />
+<p><span style="font-size:medium"><strong><span style="color:red">The check below can only be performed locally, at the IHR PC in the Tank Room (G24), so an on-site visit will be required.</span><br /></strong> <strong>Occasionally, if the gantry hasn't been properly/securely moved to 25</strong>, after a short while the <strong>traffic light LED could change to <span style="color:Green">solid green</span></strong>. <br />
 In this situation the <strong>IHR registers the gantry position as 68</strong> (or sometimes a 4-figure number) when running the <strong>DACQ refresh</strong> command remotely - <strong>[Off_Site_Procedure]</strong>.<br />
 In order <strong>to be sure the gantry hasn't actually been left overnight in the incorrect Fully Upright (68) position</strong> (<em>and liquefaction has been taking place for a few hours</em>), <strong>select the History Plot icon</strong>, and <strong>examine the "Pressures" plot</strong>.<br /> 
 If the <strong><span style="color:red">red</span> Tank</strong> <strong><a href="../../../images/meg/Pressures.jpg">plot</a></strong> is showing its <strong>normal downward trajectory</strong>, like <strong>previous evenings with no issues</strong>, then the gantry is <strong>physically at 25</strong> but has evidently <strong>shifted slightly triggering the solid green 68 indication</strong>.<br />
@@ -6523,6 +6564,10 @@ If there are <strong>no further alarms</strong>, the recycler remains in normal 
 <li><strong>Save the resulting IHR email messages</strong>, which will note the date and time of the incident. If Estates reports a momentary power dip around the same time, that would explain it.</li>
 <li>If <strong>the pair of messages are seen repeatedly</strong>, e.g. several times a day or week, <strong>report it to Estates and/or MEGIN</strong>, as it could <strong>indicate an unstable Tank Room Mains power supply or a developing fault with the recycler's power input or UPS</strong>.</li>
 <li><strong><span style="color:maroon">Line power has been restored</span></strong>, is <strong>reported by the IHR</strong> once it detects that <strong>Mains power has been restored</strong> indicating the alarm condition has ended, and it <strong>has resumed normal operation</strong>.</li>
+</ul>
+<h3 id="any-other-issues"><strong><span style="color:red">Any other issues</span></strong></h3>
+<ul>
+<li>For <strong>any issues during normal working hours</strong>, not related to Project Setup, Acquiring Data, Stim PC usage,  e.g. <strong>water leaking through Control Room ceiling (air conditioner fault)</strong>, send an email detailing the problem to <strong><a href="mailto:repairs@contacts.bham.ac.uk">Repairs Helpdesk</a></strong>, cc-ing Ops. Manager and Ops. Administrator.</li>
 </ul>
 <!---
 Code to make text blink green, "myBlink" 
