@@ -67,6 +67,21 @@ In the **liquefaction position (25)**, traffic light should show <myBlink>**flas
 * Keep pressing the **DOWN** button until the gantry stops over the latches and the <myBlink>green **OK**</myBlink> LED starts flashing.
 	* If any other LED remains lit, press the **UP** or **DOWN** buttons as necessary to adjust the gantry position.
 
+#### **<span style="color:blue">November 2023 - Gantry Usage - slight amendment in <span style="color:green">green</span></span>**
+
+- If moving **UP from 25 to 60, or 68** ...
+	- **Press and release the UP button for a second or so** (*to release the tension on the pegs*). **<span style ="color:green">Wait briefly</span>**.
+	- **<span style="color:green"> Hold the bar down and press the UP button to move the gantry up 3" or 4" (to fully release the pegs)</span>**
+	- **<span style="color:green"> Release the handle and </span> press the UP button** to reach **60**, or ...
+	- **Now keeping gentle pressure down on the bar again**, to allow bypassing of 60 position, **press the UP button to reach 68**.
+	- Release the bar when the pegs are felt being pulled into position. The **<span style ="color:green">green</span>** **OK** LED comes on **solid green**.
+		- If any other LED remains lit, press the **UP** or **DOWN** buttons as necessary to adjust the gantry position.
+- If moving **DOWN from 68, or 60, to 25** ...
+	- **Press the UP button for a second or so, then release** (*to release the tension on the pegs*). **<span style ="color:green">Wait briefly</span>**.
+	- **Keeping gentle pressure down on the bar**, to allow bypassing of 68 and 60 positions, **press the DOWN button to reach 25**, the latches locking and the <myBlink>green **OK**</myBlink> LED starts flashing.
+	- **<span style ="color:green">The bar can be released</span>** <span style ="color:green">once the gantry has **moved 3" or 4" past the 60 position**</span>.
+		- If any other LED remains lit, press the **UP** or **DOWN** buttons as necessary to adjust the gantry position.
+
 <!---
 Code to make text blink green, "myBlink" 
 --->

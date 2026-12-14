@@ -16,5 +16,5 @@ Finally, the battery will not drive the regulator anymore and the output will be
 
 **<span style=font-size:medium;color:maroon>Battery change (9V):</span>**
 
-- **13th April 2026**
+- **10th December 2026**
 
