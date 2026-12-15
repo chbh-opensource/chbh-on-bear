@@ -30,6 +30,13 @@ This may remove/stop the receiving of the “**Error in cryocooler! ...**” err
 	<span style="font-size:medium">**Estates usually advise it may take a while for the Chillers to reboot/restart**.<br />
 	Keep an eye on the "*Follow data log*", looking for "**0x800**" (*normal idle status*), indicating "**SUMITOMO_DIAG_SOLENOID_OPEN**", indicating "**cooling water back**", indicating **"Normal Mode" can be resumed**, **[Off_Site_Procedure]**.</span>
 
+!!! Note
+	<span style="font-size:medium"><span style="color:maroon">**For future reference/to possibly avoid this error</span>...**<br />
+	**If Braywhites or Estates plan to check the cooling system out-of-hours**/when liquefaction is occurring, **schedule a Measurement Window to start 30min before and to continue 30min after any arranged visit**.<br />
+	This will **take the IHR out of liquefaction mode**, so the **cryocooler won't be operating if cooling water is subsequently lost**.<br />
+	<span style="color:red">If the tank pressures become unduly high due to this extra Measurement Window, subsequent Acquiring sessions may need to be reduced in length, 
+	or liquefaction may need to be started earlier than usual on that day.</span></span>
+
 - **<span style="color:maroon">Cryocooler is online again</span>**, *might* be reported by the IHR, once liquefaction is confirmed/crycooler is running.
 
 ### **<span style="color:red">Abnormal liquefaction rate</span>**
