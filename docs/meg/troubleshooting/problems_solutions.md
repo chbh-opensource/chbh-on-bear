@@ -80,12 +80,12 @@ instead of the normal logging-out procedure as usual/at EoD.**
 		- **Check for any University-wide emails, or Teams messsages, from IT Services**.
 		- Check the **[System Status](https://itservicedesk.bham.ac.uk/itportal?id=services_status)** page.
 		- Once any **network issues are resolved, the IHR should send out the cleared message**. If not received, a DACQ reboot might be required afterall - **[Link to DACQ Workstation is down](../../meg/troubleshooting/linkdown_dacq.md)**
- -  **If at home during the day, 'phone MEG Control Room [Information]** to query the Operator as to the state of the DACQ.
+ -  **If at home during the day, 'phone MEG Control Room ([Information](https://canvas.bham.ac.uk/courses/81128/files/folder/MEG?preview=22584280)**) to query the Operator as to the state of the DACQ.
 	- **If necessary, have them follow** the **[Link to DACQ Workstation is down](../../meg/troubleshooting/linkdown_dacq.md)** procedure, and to **inform of any issues seen**.
-- **It may require an on-site visit by HC personnel to restart the DACQ ...**
-	 - **If Acquisition is not running as expected** (e.g. the Operator may report a **[Gantry Position](../../meg/troubleshooting/gantry_position.md)** error, as is not confident to fix it).
-	 - If the **Operator is not confident** to run any required **[RAP](../../meg/acquisition/rap.md)** or **[soft boot of the electronics](../../meg/acquisition/restart_acquisition.md/#resetting-the-electronics)**.
-	 - If the **error has been received out-of-hours/overnight**, due to an unexpected reboot.
+- **May require an on-site visit by HC personnel to restart the DACQ if ...**
+	 - **Acquisition is not running as expected** (e.g. the Operator may report a **[Gantry Position](../../meg/troubleshooting/gantry_position.md)** error and is not confident to fix it).
+	 - The **Operator is not confident** to run any required **[RAP](../../meg/acquisition/rap.md)** or **[soft boot of the electronics](../../meg/acquisition/restart_acquisition.md/#resetting-the-electronics)**.
+	 - The **error has been received out-of-hours/overnight**, due to an unexpected reboot.
 - **<span style="color:maroon">Link to DACQ workstation up again</span>**, is the **cleared message reported by the IHR** once **DACQ communication has been reestablished**.
 
 

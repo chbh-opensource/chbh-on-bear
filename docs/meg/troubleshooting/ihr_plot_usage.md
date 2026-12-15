@@ -4,9 +4,9 @@ The control daemon runs independently of the plotter script, which only extracts
 Plotting can therefore be run at any time, plots can be left open, and multiple plot windows opened at the same time.<br />
 Offline plotting is also available (with proper configuration of the file locations).
 
-**<span style="color:maroon">Via the IHR PC (Tank Room, G24) - <span style="color:red">not remotely!!</span></span>**
+**<span style="color:maroon">Via the IHR PC (Tank Room, G24), or remotely [Off_Site_Procedure]</span>**
 
-- **Open** a terminal window (click on the **Konsole** Terminal button, lower left of the IHR window), then type ...
+- **Open** a terminal window (if on-site, click on the **Konsole** Terminal button, lower left of the IHR window), then type ...
 
 	- **megadmin@neptunus-20170801:/> <span style="color:red">cd /neuro/cryo/bin</span>**
 	!!! note "The default Terminal window on the IHR now opens to ...<br/> "*megadmin@neptunus-20170801:/opt/neuromag/cryo/bin>*" <br />so the above "cd (change directory)" may not be needed."

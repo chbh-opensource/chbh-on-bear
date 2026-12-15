@@ -1,8 +1,8 @@
 # MEG Usage time
 
-**<span style="color:maroon">To see how much MEG usage time can be obtained ... <br /> - via the IHR PC (Tank Room, G24) - <span style="color:red">not remotely!!</span></span>**
+**<span style="color:maroon">To see how much MEG usage time can be obtained ... <br /> - via the IHR PC (Tank Room, G24) or remotely **[Off_Site_Procedure]**</span>**
 
-- **Open** a terminal window (click on the **Konsole** Terminal button, lower left of the IHR window), then type ...
+- **Open** a terminal window (if on-site, click on the **Konsole** Terminal button, lower left of the IHR window), then type ...
 
 	- **megadmin@neptunus-20170801:/> <span style="color:red">cd /neuro/cryo/bin</span>**
 	!!! note "The default Terminal window on the IHR now opens to ...<br/> "*megadmin@neptunus-20170801:/opt/neuromag/cryo/bin>*" <br />so the above "cd (change directory)" may not be needed."
