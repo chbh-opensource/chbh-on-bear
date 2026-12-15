@@ -54,7 +54,7 @@ This may remove/stop the receiving of the “**Error in cryocooler! ...**” err
 	 - If **gantry postion is incorrect, not 25** ...
 		- **```DACQ: CONNECTED, STANDBY Gantry angle: 60```**
 		- **Email the last Operator** (*check Calpendo*) to inform them of their **need to return to the Lab to move the gantry** to Liquefaction.
-		- If **unable to contact** them, **email the Operators**, **<span style="color:blue">Chbh-meg-operator[@]lists.bham.ac.uk</span>**, to **query if anyone is on-site and able to move the gantry**, or is **willing to attend the Lab to do so**.
+		- If **unable to contact** them, **email the Operators**, **<span style="color:blue">Chbh-meg-operator[at]lists.bham.ac.uk</span>**, to **query if anyone is on-site and able to move the gantry**, or is **willing to attend the Lab to do so**.
 		- If **none are willing**, then an **on-site visit will be required by HC to move the gantry to 25**.
  - **<span style="color:maroon">Liquefaction rate normal again</span>**, will be **reported by the IHR** once **gantry has been moved to the liquefaction position ("25")**.
 
